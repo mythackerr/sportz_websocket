@@ -8,3 +8,6 @@ To run this project:
 bun install 
 bun run dev
 ```
+
+Database:
+- (Neon)[https://orm.drizzle.team/docs/tutorials/drizzle-with-neon]
